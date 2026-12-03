@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV — Joongyong Koh</title>
+<meta name="description" content="Curriculum vitae of Joongyong Koh.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* index.html과 같은 토큰. 인쇄(⌘P)하면 A4 PDF로 깔끔하게 나오도록 @media print 포함 */
+:root {
+  --bg: #fdfdfb; --text: #1a1a1a; --text-soft: #4f4f4f; --muted: #858378;
+  --rule: #d8d4cc; --accent: #9e2f2f; --link: #1f4f8a;
+  --serif: "Crimson Pro", Georgia, serif;
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #121212; --text: #e8e6e1; --text-soft: #b6b3ac; --muted: #8b887f; --rule: #2e2d2b; --accent: #f08c8c; --link: #9ec1ff; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); font-size: 15px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+a { color: var(--link); text-decoration: none; }
+a:hover { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+cite, em { font-style: italic; }
+
+.page { max-width: 860px; margin: 0 auto; padding-left: max(28px, env(safe-area-inset-left, 0px)); padding-right: max(28px, env(safe-area-inset-right, 0px)); padding-block: 28px 64px; }
+.back { font-size: 0.85rem; font-weight: 500; }
+.back a { color: var(--text-soft); }
+
+header { margin: 28px 0 8px; }
+header h1 { font-family: var(--serif); font-size: 2.3rem; font-weight: 600; margin: 0; line-height: 1.1; }
+header .kr { color: var(--text-soft); margin: 2px 0 12px; }
+header p { margin: 0; color: var(--text-soft); font-size: 0.92rem; }
+header .contact { margin-top: 8px; color: var(--text); }
+
+h2 { font-family: var(--serif); font-size: 1.3rem; font-weight: 600; margin: 34px 0 12px; padding-top: 16px; border-top: 1px solid var(--rule); }
+h3 { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin: 18px 0 8px; }
+h2 + h3 { margin-top: 0; }
+
+.rows { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.rows > li { display: grid; grid-template-columns: 1fr auto; gap: 0 18px; align-items: baseline; }
+.rows .what { min-width: 0; }
+.rows .t { font-weight: 600; }
+.rows .s { display: block; color: var(--text-soft); font-size: 0.92rem; }
+.rows .when { color: var(--muted); font-size: 0.88rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+.refs { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.refs li { padding-left: 1.6em; text-indent: -1.6em; }
+.refs .note { display: block; text-indent: 0; color: var(--accent); font-size: 0.9rem; }
+.refs .note a { color: inherit; }
+
+p.plain { margin: 0; }
+footer { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--rule); font-size: 0.8rem; color: var(--muted); }
+
+@media (max-width: 620px) {
+  .page { padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: max(18px, env(safe-area-inset-right, 0px)); }
+  .rows > li { grid-template-columns: 1fr; }
+  header h1 { font-size: 1.9rem; }
+}
+@media print {
+  :root { --bg: #fff; --text: #000; --text-soft: #333; --muted: #555; --rule: #bbb; --link: #000; --accent: #000; }
+  body { font-size: 10.5pt; }
+  .page { max-width: none; padding: 0; }
+  .back { display: none; }
+  h2 { break-after: avoid; }
+  .rows > li, .refs li { break-inside: avoid; }
+  @page { size: A4; margin: 18mm 18mm 16mm; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="back"><a href="./">← Home</a></div>
+
+  <header>
+    <h1>Joongyong Koh</h1>
+    <div class="kr">고중용 · 高重容</div>
+    <p>Lecturer, School of Digital Humanities and Computational Social Sciences, KAIST</p>
+    <p>Academic Research Professor, National Research Foundation of Korea</p>
+    <p>Visiting Researcher, Institute of Korean Political Studies, Seoul National University</p>
+    <p class="contact">jykoh0301@gmail.com · imma-k.github.io</p>
+  </header>
+
+  <h2>Research Interests</h2>
+  <p class="plain">Comparative Politics, Institutionalist Political History, Institutionalism, Korean Political History, Rational Choice Theory, Collective Action Problem, Comparative Constitutionalism.</p>
+
+  <h2>Education</h2>
+  <ul class="rows">
+    <li><div class="what"><span class="t">Ph.D., Political Science, Seoul National University</span><span class="s">Thesis: Separation of Powers in the First Republic of Korea: The Achievements and Limitations</span></div><span class="when">2018.09 – 2026.02</span></li>
+    <li><div class="what"><span class="t">M.A., Political Science, Seoul National University</span><span class="s">Thesis: Decision Rules during Constitution-making: A Study of the 1948 Korean Constitutional Assembly</span></div><span class="when">2016.09 – 2018.08</span></li>
+    <li><div class="what"><span class="t">B.A., Economics, Seoul National University</span><span class="s">Minor in Business Administration</span></div><span class="when">2008.03 – 2016.08</span></li>
+  </ul>
+
+  <h2>Publications</h2>
+  <h3>Peer-Reviewed Articles</h3>
+  <ul class="refs">
+    <li>Joongyong Koh. 2026. “The Ideological Landscape of the 1948 Korean Constitutional Assembly: Plenary Dominance and Political Diversity.” <cite>Journal of Korean Politics</cite> 35(2): 71–104. <a href="https://doi.org/10.35656/JKP.35.2.5">doi:10.35656/JKP.35.2.5</a></li>
+    <li>Joongyong Koh. 2026. “Before the Crisis: Institutional Tensions and the Road to the Pusan Political Crisis, 1950–1952.” <cite>Korean Political Science Review</cite> 60(2): 25–47. <a href="https://doi.org/10.18854/kpsr.2026.60.2.014">doi:10.18854/kpsr.2026.60.2.014</a></li>
+    <li>Joongyong Koh. 2021. “A Study of the Constitutional Assembly’s Political Composition in Its Early Stage.” <cite>Journal of Korean Politics</cite> 30(1): 65–92. <a href="https://doi.org/10.35656/JKP.30.1.3">doi:10.35656/JKP.30.1.3</a></li>
+  </ul>
+  <h3>Book</h3>
+  <ul class="refs">
+    <li>Ahn, T.K., Young Soo Kim, Jungug Choi, Hee Kyung Suh, and Joongyong Koh. 2023. <cite>Making the Korean Constitution of 1948</cite> [『1948년 헌법을 만들다: 제헌국회 20일의 현장』]. Seoul: Forum. <a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=317443314">Aladin</a><span class="note"><a href="https://www.nas.go.kr/page/59725ab6-21c4-11ec-8e17-001e6746f4e8?searchGubun=N&amp;page=1&amp;search_text=1948%EB%85%84">Outstanding Academic Book</a>, National Academy of Sciences, Republic of Korea, 2024</span></li>
+  </ul>
+
+  <h2>Presentations</h2>
+  <h3>Conferences</h3>
+  <ul class="rows">
+    <li><div class="what"><span class="t">National Museum of Korean Contemporary History</span><span class="s">Designated discussant for the Daejeon and South Chungcheong region, on Min-seok Kim (Chungnam National University), at the final report conference of the research project “Local Democratization Movements” (Principal Investigator: Taek Sun Lee).</span></div><span class="when">2026.11.27</span></li>
+    <li><div class="what"><span class="t">Korean Association of Local Council Studies</span><span class="s">Discussant for Young-hwan Park and Woo-young Jang, “Who Believes in Election Fraud Claims?: The Case of the 9th Nationwide Local Elections,” Panel 4 (“The 9th Nationwide Local Elections and Local Politics”) at the Summer Conference.</span></div><span class="when">2026.08.28</span></li>
+    <li><div class="what"><span class="t">Korean Association of Party Studies</span><span class="s">Presented “Constitutional History of the First Republic of Korea: Separation of Powers and Democracy” on the “Constitutional History of the Republic of Korea” panel at the 2026 Summer Conference.</span></div><span class="when">2026.07.03</span></li>
+    <li><div class="what"><span class="t">Korean Association for Political and Diplomatic History</span><span class="s">Joongyong Koh, T.K. Ahn, and Sun-Woo Lee. “An Essay on Institutionalist Political History,” presented by Joongyong Koh at the June Academic Conference.</span></div><span class="when">2026.06.26</span></li>
+    <li><div class="what"><span class="t">National Museum of Korean Contemporary History</span><span class="s">Discussant for Min-seok Kim, “Democratization Movements Beyond the Democratization Movement: Exploring Archival Sources on the Science and Technology Movement in Daejeon, 1980s–1990s,” at the interim project report and joint conference with the Korean Association for Political and Diplomatic History.</span></div><span class="when">2026.06.22</span></li>
+    <li><div class="what"><span class="t">International Conference in Honor of the 80th Anniversary of the Liberation of Korea</span><span class="s">Presented “Far-right only?: The Ideological Landscape of the 1948 Korean Constitutional Assembly” at Panel 4. Co-hosted by the Northeast Asian History Foundation, the Kyujanggak Institute for Korean Studies, and the Institute of Social Sciences, SNU. (Co-ordinators: Yumi Moon, T.K. Ahn, Taek Sun Lee)</span></div><span class="when">2025.08.05</span></li>
+    <li><div class="what"><span class="t">Korean Association for Political and Diplomatic History</span><span class="s">Presented “A Reinterpretation of the Busan Political Turmoil through the National Assembly Records” at the 26th Monthly Research Meeting. (Discussants: Sun-Woo Lee, Taek Sun Lee)</span></div><span class="when">2024.10.26</span></li>
+    <li><div class="what"><span class="t">Korean Political Science Association Annual Conference</span><span class="s">“War and Everyday Politics: A Reinterpretation of the 1952 Busan Political Turmoil” at the Final Presentation for the 1st Woonkyung Foundation Korean Politics Academic Research Paper Contest.</span></div><span class="when">2023.12.02</span></li>
+    <li><div class="what"><span class="t">Midwest Political Science Association, Chicago</span><span class="s">“Decision Rules during Constitution-making: A Study of the 1948 Korean Constitutional Assembly.” (Poster)</span></div><span class="when">2019.04.04</span></li>
+  </ul>
+  <h3>Symposia</h3>
+  <ul class="rows">
+    <li><div class="what"><span class="t">Jo Bong-am 2025 Memorial Symposium</span><span class="s">Presented “The Wartime National Assembly and the Leadership of Jo Bong-am.”</span></div><span class="when">2025.06.20</span></li>
+    <li><div class="what"><span class="t">Jo Bong-am 2024 Memorial Symposium</span><span class="s">Discussant at the “Jo Bong-am and 21st-Century Republic of Korea” symposium, with a keynote presentation by Myung-lim Park.</span></div><span class="when">2024.07.15</span></li>
+    <li><div class="what"><span class="t">Book Launch and Panel Discussion for Jo Bong-am’s Biography</span><span class="s">Panelist at the “Symposium on Re-reading Modern Korean History through Jo Bong-am and the Book Launch of <cite>The Path of a Free Man</cite>.”</span></div><span class="when">2023.08.11</span></li>
+  </ul>
+  <h3>Seminars and Workshops</h3>
+  <ul class="rows">
+    <li><div class="what"><span class="t">Research Group on Contemporary Political History, The Korean History Society</span><span class="s">Presented “Far-right only?: The Ideological Landscape of the 1948 Korean Constitutional Assembly.”</span></div><span class="when">2025.11.25</span></li>
+    <li><div class="what"><span class="t">SNU Department of Political Science and International Relations Research Presentation</span><span class="s">Presented “The Prime Minister and Acting Prime Minister of the First Republic.” (Discussant: Sun-Woo Lee)</span></div><span class="when">2024.11.27</span></li>
+    <li><div class="what"><span class="t">20th Century History Research Seminar</span><span class="s">Presented “Why Did the National Assembly Fail to Prevent the Busan Political Turmoil?” (Discussant: Min su Kang)</span></div><span class="when">2024.03.22</span></li>
+    <li><div class="what"><span class="t">20th Century History Research Seminar Winter Open Conference</span><span class="s">Discussant on “Students, Soldiers, and Gangsters: A Study of Political Culture in Korea in the 1950s–60s,” a project supported by the Department of History’s Capacity Building Program for the 2nd semester of the 2023 academic year. (Presenter: Kwanghun Park)</span></div><span class="when">2024.02.27</span></li>
+    <li><div class="what"><span class="t">20th Century History Research Seminar</span><span class="s">Presented “The Evolution of the Separation of Powers in the First Republic: Achievements and Limitations as Seen through National Assembly Records.” (Discussant: Wonkyoo Lee)</span></div><span class="when">2023.10.26</span></li>
+  </ul>
+
+  <h2>Teaching</h2>
+  <h3>Instructor, KAIST</h3>
+  <ul class="rows">
+    <li><div class="what"><span class="t">Special Topics in Political Science: Korean Politics</span><span class="s">Spring 2026 student evaluation 4.82/5.00 (SD 0.33)</span></div><span class="when">Spring, Fall 2026</span></li>
+    <li><div class="what"><span class="t">Introduction to Politics</span><span class="s">Spring 2026 student evaluation 4.55/5.00 (SD 0.78); university average 4.55</span></div><span class="when">Spring, Fall 2026</span></li>
+  </ul>
+  <h3>Teaching Assistant, Seoul National University</h3>
+  <ul class="rows">
+    <li><div class="what">Special Topics in Modern Political Science: Reading Primary Sources for Institutionalist Political History (Prof. T.K. Ahn)</div><span class="when">Fall 2025</span></li>
+    <li><div class="what">University Writing 2: Writing for Science and Technology (Prof. Seul A Jang)</div><span class="when">Spring 2025</span></li>
+    <li><div class="what">Understanding Modern Politics (Dr. Seul A Jang)</div><span class="when">Fall 2024</span></li>
+    <li><div class="what">Practice in Public Choice Theory (Prof. T.K. Ahn)</div><span class="when">Spring 2024</span></li>
+    <li><div class="what">Special Topics in Modern Political Science: Political Theory and Political History (Prof. T.K. Ahn)</div><span class="when">Fall 2023</span></li>
+    <li><div class="what">History of Korean Politics (Prof. Taek Sun Lee)</div><span class="when">Fall 2023</span></li>
+    <li><div class="what">Introduction to Politics (Dr. Taeyoung Kim)</div><span class="when">Fall 2022</span></li>
+    <li><div class="what">Introduction to Political Science (Prof. T.K. Ahn)</div><span class="when">Fall 2016; Spring 2022–2024</span></li>
+    <li><div class="what">Global Leaders Program Special Project Seminar (Chair: Prof. T.K. Ahn)</div><span class="when">Fall 2020</span></li>
+  </ul>
+
+  <h2>Positions</h2>
+  <ul class="rows">
+    <li><div class="what"><span class="t">Lecturer</span><span class="s">School of Digital Humanities and Computational Social Sciences, KAIST</span></div><span class="when">2026.03 – present</span></li>
+    <li><div class="what"><span class="t">Academic Research Professor in the Humanities and Social Sciences, Type B</span><span class="s">National Research Foundation of Korea</span></div><span class="when">2026.06 – 2027.05</span></li>
+    <li><div class="what"><span class="t">Visiting Researcher</span><span class="s">Institute of Korean Political Studies, Seoul National University</span></div><span class="when">2026.03 – present</span></li>
+    <li><div class="what"><span class="t">Researcher</span><span class="s">Institute of Korean Political Studies, Seoul National University</span></div><span class="when">2020.09 – 2026.02</span></li>
+    <li><div class="what"><span class="t">Research Assistant</span><span class="s">NRF General Collaborative Research Program, “Korean Politics and Ideology through the Records of the Constitutional Assembly” (NRF-2019S1A5A2A03043021)</span></div><span class="when">2019.07 – 2023.06</span></li>
+    <li><div class="what"><span class="t">Assistant</span><span class="s">Department of Political Science and International Relations, SNU</span></div><span class="when">2018.03 – 2019.06</span></li>
+    <li><div class="what"><span class="t">Assistant</span><span class="s">Institute of Korean Political Studies, SNU</span></div><span class="when">2017.04 – 2018.02</span></li>
+    <li><div class="what"><span class="t">Assistant</span><span class="s">Philosophy, Politics and Economics Interdisciplinary Major Office, SNU</span></div><span class="when">2016.12 – 2017.02</span></li>
+  </ul>
+
+  <h2>Grants and Honors</h2>
+  <ul class="rows">
+    <li><div class="what"><a href="https://www.nas.go.kr/page/59725ab6-21c4-11ec-8e17-001e6746f4e8?searchGubun=N&amp;page=1&amp;search_text=1948%EB%85%84">Outstanding Academic Book</a>, National Academy of Sciences, Republic of Korea (<cite>Making the Korean Constitution of 1948</cite>)</div><span class="when">2024</span></li>
+    <li><div class="what">SNU Department of Political Science and International Relations Alumni Association Scholarship</div><span class="when">2024</span></li>
+    <li><div class="what">Woonkyung Foundation Research Grant for Korean Politics</div><span class="when">2023</span></li>
+    <li><div class="what">SNU Next-Generation Scholar Support for Basic Studies, Type B (KRW 24,000,000/year)</div><span class="when">2022 – 2024</span></li>
+    <li><div class="what">SNU 10-10 Project, Visiting Researcher Support for Ph.D. Candidates (KRW 7,000,000)</div><span class="when">2021 – 2022</span></li>
+    <li><div class="what">SNU Next-Generation Scholar Support Program for Rare Studies (KRW 10,000,000)</div><span class="when">2019 – 2020</span></li>
+  </ul>
+
+  <h2>Fieldwork</h2>
+  <ul class="rows">
+    <li><div class="what">Library of Congress, Washington, D.C. (funded by the SNU 10-10 Project)</div><span class="when">2022.01 – 02</span></li>
+    <li><div class="what">Chengdu and Beijing, China</div><span class="when">2023.07 – 08</span></li>
+  </ul>
+
+  <h2>Service</h2>
+  <ul class="rows">
+    <li><div class="what">Director of External Relations, Korean Association for Political and Diplomatic History</div><span class="when">2026.03 – present</span></li>
+    <li><div class="what">Committee Member, Local Council Research Section, Korean Political Science Association</div><span class="when">2026</span></li>
+    <li><div class="what">Executive Secretary, Korean Association for Political and Diplomatic History</div><span class="when">2024.03 – 2025.02</span></li>
+    <li><div class="what">Secretary, SNU Political Science Major Chotoh-hoe</div><span class="when">2020.09 – 2022.12</span></li>
+    <li><div class="what">Doctoral Representative, Political Science Graduate Student Council, SNU</div><span class="when">2018.09 – 2019.02</span></li>
+  </ul>
+
+  <h2>Languages</h2>
+  <p class="plain">Korean (native), English (fluent), German (reading), Japanese (elementary), Chinese (elementary).</p>
+
+  <h2>Music</h2>
+  <ul class="rows">
+    <!-- 링크는 YouTube Music. 벅스 정보는 vita 저장소 CV 마스터에 있음 -->
+    <li><div class="what"><span class="t"><a href="https://music.youtube.com/playlist?list=OLAK5uy_lcnSzT4sQBYo_GMmu7S3gVdXR3GeUmXEg"><cite>Band Cameo EP (2026 Remastered)</cite></a></span><span class="s">Band Cameo, remastered reissue</span></div><span class="when">2026.10.23</span></li>
+    <li><div class="what"><span class="t"><a href="https://music.youtube.com/playlist?list=OLAK5uy_kfA873r7XZGFHNMyrcODTEYuim6NQKjgU"><cite>Cameo Demo</cite></a></span><span class="s">Band Cameo, EP</span></div><span class="when">2016.04.18</span></li>
+  </ul>
+
+  <footer>Last updated December 2026.</footer>
+</div>
+</body>
+</html>
