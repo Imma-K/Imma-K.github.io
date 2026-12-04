@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이력서 — 고중용</title>
+<meta name="description" content="고중용(Joongyong Koh) 이력서.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600&family=Noto+Serif+KR:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* index.html과 같은 토큰. 인쇄(⌘P)하면 A4 PDF로 깔끔하게 나오도록 @media print 포함 */
+:root {
+  --bg: #fdfdfb; --text: #1a1a1a; --text-soft: #4f4f4f; --muted: #858378;
+  --rule: #d8d4cc; --accent: #9e2f2f; --link: #1f4f8a;
+  --serif: "Crimson Pro", "Noto Serif KR", Georgia, serif;
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #121212; --text: #e8e6e1; --text-soft: #b6b3ac; --muted: #8b887f; --rule: #2e2d2b; --accent: #f08c8c; --link: #9ec1ff; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); font-size: 15px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+a { color: var(--link); text-decoration: none; }
+a:hover { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+cite, em { font-style: italic; }
+
+.page { max-width: 860px; margin: 0 auto; padding-left: max(28px, env(safe-area-inset-left, 0px)); padding-right: max(28px, env(safe-area-inset-right, 0px)); padding-block: 28px 64px; }
+.back { font-size: 0.85rem; font-weight: 500; }
+.back a { color: var(--text-soft); }
+
+header { margin: 28px 0 8px; }
+header h1 { font-family: var(--serif); font-size: 2.3rem; font-weight: 600; margin: 0; line-height: 1.1; }
+header .kr { color: var(--text-soft); margin: 2px 0 12px; }
+header p { margin: 0; color: var(--text-soft); font-size: 0.92rem; }
+header .contact { margin-top: 8px; color: var(--text); }
+
+h2 { font-family: var(--serif); font-size: 1.3rem; font-weight: 600; margin: 34px 0 12px; padding-top: 16px; border-top: 1px solid var(--rule); }
+h3 { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin: 18px 0 8px; }
+h2 + h3 { margin-top: 0; }
+
+.rows { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.rows > li { display: grid; grid-template-columns: 1fr auto; gap: 0 18px; align-items: baseline; }
+.rows .what { min-width: 0; }
+.rows .t { font-weight: 600; }
+.rows .s { display: block; color: var(--text-soft); font-size: 0.92rem; }
+.rows .when { color: var(--muted); font-size: 0.88rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+.refs { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.refs li { padding-left: 1.6em; text-indent: -1.6em; }
+.refs .note { display: block; text-indent: 0; color: var(--accent); font-size: 0.9rem; }
+.refs .note a { color: inherit; }
+
+p.plain { margin: 0; }
+footer { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--rule); font-size: 0.8rem; color: var(--muted); }
+
+@media (max-width: 620px) {
+  .page { padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: max(18px, env(safe-area-inset-right, 0px)); }
+  .rows > li { grid-template-columns: 1fr; }
+  header h1 { font-size: 1.9rem; }
+}
+@media print {
+  :root { --bg: #fff; --text: #000; --text-soft: #333; --muted: #555; --rule: #bbb; --link: #000; --accent: #000; }
+  body { font-size: 10.5pt; }
+  .page { max-width: none; padding: 0; }
+  .back { display: none; }
+  h2 { break-after: avoid; }
+  .rows > li, .refs li { break-inside: avoid; }
+  @page { size: A4; margin: 18mm 18mm 16mm; }
+}
+.lang { float: right; font-size: 0.85rem; font-weight: 500; color: var(--muted); }
+.lang a { color: var(--text-soft); }
+.lang strong { color: var(--text); font-weight: 600; }
+@media print { .lang { display: none; } }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="back"><a href="./">← Home</a><span class="lang"><a href="cv.html">English</a> | <strong>한국어</strong></span></div>
+
+  <header>
+    <h1>고중용</h1>
+    <div class="kr">高重容 · Joongyong Koh</div>
+    <p>한국과학기술원(KAIST) 디지털인문사회과학부 강사</p>
+    <p>한국연구재단 인문사회학술연구교수(B유형)</p>
+    <p>서울대학교 한국정치연구소 객원연구원</p>
+    <p class="contact">jykoh0301@gmail.com · imma-k.github.io</p>
+  </header>
+
+  <h2>연구 분야</h2>
+  <p class="plain">비교정치제도 · 한국정치 · 대통령제와 의원내각제 · 헌법 설계 · 의회 · 제도주의정치사 · 합리적 선택 제도주의 · 민주주의 이론</p>
+
+  <h2>학력</h2>
+  <ul class="rows">
+    <li><div class="what"><span class="t">서울대학교 정치학박사</span><span class="s">제1공화국 본회의 중심 입법부 연구: 삼권분립의 성과와 한계 (지도교수 안도경)</span></div><span class="when">2026.02.25</span></li>
+    <li><div class="what"><span class="t">서울대학교 정치학석사</span><span class="s">제헌과정에서의 의사결정규칙: 대한민국 1948 제헌국회에 대한 일연구</span></div><span class="when">2018.08.29</span></li>
+    <li><div class="what"><span class="t">서울대학교 경제학사</span><span class="s">경영학 부전공</span></div><span class="when">2016.08.29</span></li>
+  </ul>
+
+  <h2>연구 실적</h2>
+  <h3>학술지 논문 (KCI)</h3>
+  <ul class="refs">
+    <li>고중용. 2026. “제헌국회의 이념적 풍경: 본회의 중심제와 정치적 다양성.” 『한국정치연구』 35권 2호, 71–104. <a href="https://doi.org/10.35656/JKP.35.2.5">doi:10.35656/JKP.35.2.5</a></li>
+    <li>고중용. 2026. “국회회의록을 통해 본 부산정치파동의 전사(前史): 제도적 긴장의 축적.” 『한국정치학회보』 60권 2호, 25–47. <a href="https://doi.org/10.18854/kpsr.2026.60.2.014">doi:10.18854/kpsr.2026.60.2.014</a></li>
+    <li>고중용. 2021. “제헌국회 초기의 정치세력 분포에 대한 연구.” 『한국정치연구』 30권 1호, 65–92. <a href="https://doi.org/10.35656/JKP.30.1.3">doi:10.35656/JKP.30.1.3</a></li>
+  </ul>
+  <h3>저서</h3>
+  <ul class="refs">
+    <li>안도경·김영수·최정욱·서희경·고중용. 2023. 『1948년 헌법을 만들다: 제헌국회 20일의 현장』. 포럼. <a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=317443314">알라딘</a><span class="note"><a href="https://www.nas.go.kr/page/59725ab6-21c4-11ec-8e17-001e6746f4e8?searchGubun=N&amp;page=1&amp;search_text=1948%EB%85%84">대한민국학술원 2024년 우수학술도서</a></span></li>
+  </ul>
+
+  <h2>경력</h2>
+  <ul class="rows">
+    <li><div class="what"><span class="t">한국연구재단 인문사회학술연구교수(B유형)</span></div><span class="when">2026.06.01 – 2027.05.31</span></li>
+    <li><div class="what"><span class="t">한국과학기술원(KAIST) 디지털인문사회과학부 강사</span></div><span class="when">2026.03.02 –</span></li>
+    <li><div class="what"><span class="t">한국연구재단 일반공동연구 연구보조원</span><span class="s">『제헌국회회의록』을 통해서 본 대한민국의 정치와 이념 (NRF-2019S1A5A2A03043021)</span></div><span class="when">2019.07.01 – 2023.06.30</span></li>
+    <li><div class="what"><span class="t">서울대학교 정치외교학부 조교</span></div><span class="when">2018.03.02 – 2019.06.30</span></li>
+    <li><div class="what"><span class="t">서울대학교 한국정치연구소 조교</span></div><span class="when">2017.04.01 – 2018.02.28</span></li>
+    <li><div class="what"><span class="t">서울대학교 정치경제철학 연계전공 사무실 조교</span></div><span class="when">2016.12.01 – 2017.02.28</span></li>
+  </ul>
+
+  <h2>강의</h2>
+  <h3>KAIST 강의</h3>
+  <ul class="rows">
+    <li><div class="what"><span class="t">정치학특강〈한국정치〉</span></div><span class="when">2026 가을</span></li>
+    <li><div class="what"><span class="t">정치학 개론</span></div><span class="when">2026 가을</span></li>
+    <li><div class="what"><span class="t">정치학특강〈한국정치〉</span><span class="s">강의평가 4.82/5.00 (표준편차 0.33)</span></div><span class="when">2026 봄</span></li>
+    <li><div class="what"><span class="t">정치학 개론</span><span class="s">강의평가 4.55/5.00 (표준편차 0.78)</span></div><span class="when">2026 봄</span></li>
+  </ul>
+
+  <h3>서울대학교 강의 조교</h3>
+  <ul class="rows">
+    <li><div class="what"><span class="t">현대정치학특강(제도주의 정치사 연구를 위한 사료 강독)</span><span class="s">안도경 교수</span></div><span class="when">2025 가을</span></li>
+    <li><div class="what"><span class="t">대학 글쓰기 2: 과학기술글쓰기 (022), (023)</span><span class="s">장슬아 교수</span></div><span class="when">2025 봄</span></li>
+    <li><div class="what"><span class="t">현대정치의 이해</span><span class="s">장슬아 박사</span></div><span class="when">2024 가을</span></li>
+    <li><div class="what"><span class="t">정치학원론 · 공공선택이론연습</span><span class="s">안도경 교수</span></div><span class="when">2024 봄</span></li>
+    <li><div class="what"><span class="t">한국정치사 입문</span><span class="s">이택선 교수</span></div><span class="when">2023 가을</span></li>
+    <li><div class="what"><span class="t">현대정치학특강(정치이론과 정치사)</span><span class="s">안도경 교수</span></div><span class="when">2023 가을</span></li>
+    <li><div class="what"><span class="t">정치학원론</span><span class="s">안도경 교수</span></div><span class="when">2023 봄</span></li>
+    <li><div class="what"><span class="t">정치학개론</span><span class="s">김태영 박사</span></div><span class="when">2022 가을</span></li>
+    <li><div class="what"><span class="t">정치학원론</span><span class="s">안도경 교수</span></div><span class="when">2022 봄</span></li>
+    <li><div class="what"><span class="t">정치외교학부 글로벌리더십연습(GLP) 특별기획세미나</span><span class="s">“대한민국정부수립 전후 시기 한국의 세계정세 인식: 제헌국회 회의록과 언론을 통해” (책임 안도경 교수)</span></div><span class="when">2020 가을</span></li>
+    <li><div class="what"><span class="t">정치학원론 (부조교)</span><span class="s">안도경 교수</span></div><span class="when">2016 가을</span></li>
+  </ul>
+
+  <h2>발표 및 토론</h2>
+  <ul class="rows">
+    <li><div class="what"><span class="t">대한민국역사박물관 지역 민주화운동 사료 조사 사업 최종보고 학술회의 지정토론</span><span class="s">대전·충남 지역 (김민석, 충남대학교). 연구책임 이택선</span></div><span class="when">2026.11.27</span></li>
+    <li><div class="what"><span class="t">한국지방의회학회 하계학술회의 토론</span><span class="s">제4패널 “제9회 전국동시지방선거와 지방정치”, 박영환·장우영. “누가 부정선거론을 믿는가?: 제9회 전국동시지방선거를 사례로”</span></div><span class="when">2026.08.28</span></li>
+    <li><div class="what"><span class="t">한국정당학회 하계학술대회 발표</span><span class="s">“대한민국 헌정사” 패널: “제1공화국 헌정사: 삼권분립과 민주주의”</span></div><span class="when">2026.07.03</span></li>
+    <li><div class="what"><span class="t">한국정치외교사학회 6월 학술회의 발표</span><span class="s">“제도주의정치사에 관한 시론” 고중용·안도경·이선우</span></div><span class="when">2026.06.26</span></li>
+    <li><div class="what"><span class="t">대한민국역사박물관 사업 중간보고 및 한국정치외교사학회 공동학술회의 토론</span><span class="s">김민석. “민주화운동 너머의 민주화운동: 1980~90년대 대전지역 과학기술운동 사료의 탐색”</span></div><span class="when">2026.06.22</span></li>
+    <li><div class="what"><span class="t">한국역사연구회 현대정치사연구반 발표</span><span class="s">“Far-right only?: The Ideological Landscape of the 1948 Korean Constitutional Assembly”</span></div><span class="when">2025.11.25</span></li>
+    <li><div class="what"><span class="t">광복 80주년 기념 국제학술회의 세션 발표</span><span class="s">“Far-right only?: The Ideological Landscape of the 1948 Korean Constitutional Assembly,” Panel 4: Constitution Making and the Politics of the Constitutional Assembly Period (1948–1950). 동북아역사재단·규장각한국학연구원·서울대학교 사회과학연구원 공동주최 (Co-ordinators: Yumi Moon, T.K. Ahn, Taek Sun Lee)</span></div><span class="when">2025.08.05</span></li>
+    <li><div class="what"><span class="t">조봉암 심포지엄 발제</span><span class="s">“전시국회와 부의장 조봉암의 리더십”</span></div><span class="when">2025.06.20</span></li>
+    <li><div class="what"><span class="t">서울대학교 정치외교학부 박사과정 연구발표</span><span class="s">“제1공화국 국무총리와 국무총리서리”, 토론자 이선우</span></div><span class="when">2024.11.27</span></li>
+    <li><div class="what"><span class="t">한국정치외교사학회 제26회 월례연구회 발표</span><span class="s">“국회회의록을 통해 본 부산정치파동 재해석”, 토론자 이선우·이택선</span></div><span class="when">2024.10.26</span></li>
+    <li><div class="what"><span class="t">조봉암 심포지엄 토론</span><span class="s">“죽산 조봉암과 21세기 대한민국”, 기조발제 박명림</span></div><span class="when">2024.07.15</span></li>
+    <li><div class="what"><span class="t">20세기 역사연구 세미나 발표</span><span class="s">“국회는 왜 부산정치파동을 막지 못했나”, 토론자 강민수</span></div><span class="when">2024.03.22</span></li>
+    <li><div class="what"><span class="t">20세기 역사연구 세미나 겨울 공개컨퍼런스 토론</span><span class="s">박광훈. “학생과 군인과 깡패: 1950~60년대 한국의 정치문화 연구.” 2023학년도 2학기 역사학부 역량강화사업 지원 프로그램</span></div><span class="when">2024.02.27</span></li>
+    <li><div class="what"><span class="t">한국정치학회 세션 발표</span><span class="s">제1회 운경재단 한국정치 학술연구 논문공모전 최종발표회. “전쟁과 일상의 정치: 부산정치파동에 대한 재해석”</span></div><span class="when">2023.12.02</span></li>
+    <li><div class="what"><span class="t">20세기 역사연구 세미나 발표</span><span class="s">“제1공화국 삼권분립의 진화: 국회회의록을 중심으로 본 성과와 한계”, 토론자 이원규</span></div><span class="when">2023.10.26</span></li>
+    <li><div class="what"><span class="t">조봉암 평전 출판기념회 토론</span><span class="s">“조봉암을 중심으로 다시 읽는 한국 현대사 심포지엄 및 『자유인의 길』 출판기념회”</span></div><span class="when">2023.08.11</span></li>
+    <li><div class="what"><span class="t">서울대학교 한국정치사 강독회 집담회 발표</span><span class="s">“제1공화국 정치사에 대한 사전 연구”</span></div><span class="when">2021.02.05</span></li>
+    <li><div class="what"><span class="t">서울대학교 정치외교학부 정치학전공 대학원생 정치사상/이론 워크숍 발표</span><span class="s">“1948년 5·10 국회의원 선거결과에 관한 일연구: 제헌국회 제1회 회기의 세력분포”</span></div><span class="when">2020.05.27</span></li>
+    <li><div class="what"><span class="t">Midwest Political Science Association 포스터 발표 (Chicago)</span><span class="s">“Decision Rules during Constitution-making: A Study of the 1948 Korean Constitutional Assembly”</span></div><span class="when">2019.04.04</span></li>
+    <li><div class="what"><span class="t">서울대학교 한국정치사 강독회 집담회 발표</span><span class="s">“대한민국 헌법의 제정 규칙”</span></div><span class="when">2019.02.22</span></li>
+  </ul>
+
+  <h2>현지 조사</h2>
+  <ul class="rows">
+    <li><div class="what"><span class="t">미국 의회도서관(Library of Congress) 사료 조사</span><span class="s">SNU 10-10 프로젝트 지원</span></div><span class="when">2022.01 – 02</span></li>
+    <li><div class="what"><span class="t">중국 현지 조사 (청두, 베이징)</span></div><span class="when">2023.07 – 08</span></li>
+  </ul>
+
+  <h2>학회 및 학내 활동</h2>
+  <ul class="rows">
+    <li><div class="what"><span class="t">한국정치외교사학회 대외협력이사</span></div><span class="when">2026.03.01 –</span></li>
+    <li><div class="what"><span class="t">서울대학교 한국정치연구소 객원연구원</span></div><span class="when">2026.03.01 –</span></li>
+    <li><div class="what"><span class="t">한국정치학회 지방의회연구분과 위원</span></div><span class="when">2026</span></li>
+    <li><div class="what"><span class="t">한국정치외교사학회 총무간사</span></div><span class="when">2024.03.01 – 2025.02.28</span></li>
+    <li><div class="what"><span class="t">서울대학교 한국정치연구소 연구원</span></div><span class="when">2020.09.01 – 2026.02.28</span></li>
+    <li><div class="what"><span class="t">서울대학교 정치학과 초토회 간사</span></div><span class="when">2020.09.01 – 2022.12.31</span></li>
+    <li><div class="what"><span class="t">서울대학교 정치외교학부 정치학전공 대학원 자치회 박사 대의원</span></div><span class="when">2018.09.01 – 2019.02.28</span></li>
+  </ul>
+
+  <h2>연구 지원 및 수상</h2>
+  <ul class="rows">
+    <li><div class="what"><span class="t"><a href="https://www.nas.go.kr/page/59725ab6-21c4-11ec-8e17-001e6746f4e8?searchGubun=N&amp;page=1&amp;search_text=1948%EB%85%84">대한민국학술원 우수학술도서</a></span><span class="s">『1948년 헌법을 만들다: 제헌국회 20일의 현장』</span></div><span class="when">2024.07</span></li>
+    <li><div class="what"><span class="t">서울대학교 정치외교학부 총동창회 장학생 (2023)</span></div><span class="when">2024.01</span></li>
+    <li><div class="what"><span class="t">운경재단 한국정치 학술연구지원사업</span></div><span class="when">2023.03 – 12</span></li>
+    <li><div class="what"><span class="t">서울대학교 기초학문분야 학문후속세대 B형</span><span class="s">연 2,400만 원</span></div><span class="when">2022 – 2024</span></li>
+    <li><div class="what"><span class="t">SNU 10-10 프로젝트 차세대 학자 지원 박사과정생 외국방문 연구</span><span class="s">700만 원</span></div><span class="when">2021</span></li>
+    <li><div class="what"><span class="t">서울대학교 특성별 학문후속세대(희소학문분야)</span><span class="s">1,000만 원</span></div><span class="when">2019.09 – 2020.02</span></li>
+  </ul>
+
+  <h2>언어</h2>
+  <p class="plain">한국어(모국어), 영어(유창), 독일어(독해), 일본어(초급), 중국어(초급)</p>
+
+  <h2>음악</h2>
+  <ul class="rows">
+    <li><div class="what"><span class="t"><a href="https://music.youtube.com/playlist?list=OLAK5uy_lcnSzT4sQBYo_GMmu7S3gVdXR3GeUmXEg">『밴드 까메오 EP (2026 Remastered)』</a></span><span class="s">밴드 까메오, 리마스터 재발매</span></div><span class="when">2026.10.23</span></li>
+    <li><div class="what"><span class="t"><a href="https://music.youtube.com/playlist?list=OLAK5uy_kfA873r7XZGFHNMyrcODTEYuim6NQKjgU">『까메오 데모』</a></span><span class="s">밴드 까메오, EP</span></div><span class="when">2016.04.18</span></li>
+  </ul>
+
+  <footer>최종 수정 2026년 12월.</footer>
+</div>
+</body>
+</html>

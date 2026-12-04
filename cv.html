@@ -69,12 +69,16 @@ footer { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--rule);
   .rows > li, .refs li { break-inside: avoid; }
   @page { size: A4; margin: 18mm 18mm 16mm; }
 }
+.lang { float: right; font-size: 0.85rem; font-weight: 500; color: var(--muted); }
+.lang a { color: var(--text-soft); }
+.lang strong { color: var(--text); font-weight: 600; }
+@media print { .lang { display: none; } }
 </style>
 </head>
 <body>
 <div class="page">
 
-  <div class="back"><a href="./">← Home</a></div>
+  <div class="back"><a href="./">← Home</a><span class="lang"><strong>English</strong> | <a href="cv-ko.html">한국어</a></span></div>
 
   <header>
     <h1>Joongyong Koh</h1>
@@ -86,7 +90,7 @@ footer { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--rule);
   </header>
 
   <h2>Research Interests</h2>
-  <p class="plain">Comparative Politics, Institutionalist Political History, Institutionalism, Korean Political History, Rational Choice Theory, Collective Action Problem, Comparative Constitutionalism.</p>
+  <p class="plain">Comparative Political Institutions · Korean Politics · Presidentialism and Parliamentarism · Constitutional Design · Legislatures · Institutionalist Political History · Rational Choice Institutionalism · Democratic Theory</p>
 
   <h2>Education</h2>
   <ul class="rows">
