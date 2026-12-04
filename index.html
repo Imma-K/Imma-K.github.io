@@ -13,6 +13,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500&text=%EA%B3%A0%EC%A4%91%EC%9A%A9%E9%AB%99%E9%87%8D%E5%AE%B9%C2%B7&display=swap">
+<!-- 髙(U+9AD9)는 Noto Serif KR에 없어서 같은 계열 JP 글꼴에서 그 한 글자만 가져옴 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500&text=%E9%AB%99&display=swap">
 <style>
 /* 한 단 레이아웃: 상단 메뉴 → 사진+이름 → 섹션들 (위에서 아래로) */
 :root {
@@ -27,7 +29,7 @@
 
   --serif: "Crimson Pro", "Noto Serif KR", Georgia, serif;
   --sans:  "Inter", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", sans-serif;
-  --kr:    "Noto Serif KR", "Apple SD Gothic Neo", serif;
+  --kr:    "Noto Serif KR", "Noto Serif JP", "Apple SD Gothic Neo", serif;
 }
 @media (prefers-color-scheme: dark) {
   :root {
